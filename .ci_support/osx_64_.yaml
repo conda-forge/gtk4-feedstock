@@ -25,7 +25,7 @@ freetype:
 gdk_pixbuf:
 - '2'
 gettext:
-- '0.25'
+- '1'
 glib:
 - '2'
 libjpeg_turbo:
